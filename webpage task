@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SILENCE THIS IS MY WEBSITE</title>
+<style>
+    body {
+        margin: 0;
+        font-family: sans-serif;
+        position: relative;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url(https://i.pinimg.com/736x/ac/cc/6d/accc6d503918345daa854e0c107ffe14.jpg) no-repeat center center;
+        background-size: cover;
+        filter: blur(0.5px);
+	transform: scale(1);
+        z-index: -1;
+    }
+
+    h1, h2, h3, p {
+        text-align: center;
+        color: white; /* blur ke baad text readable rahe */
+    }
+</style>
+
+</head>
+
+    <!-- Top Heading -->
+    <h1 style="text-align: center; color:white;">SILENCE THIS IS MY WEBSITE</h1>
+
+    <!-- First Big Image -->
+    <div style="text-align: center;">
+        <img src=https://i.pinimg.com/736x/76/b2/82/76b282ddd30d01eb0f321d196d375de1.jpg alt/42/fe/f1/="Main Hero Image" width="300">
+    </div>
+
+    <!-- Intro Text -->
+    <h2 style="text-align: center; color:dark black;">DON'T BE AFRAID, IT'S A JOKE — WELCOME!</h2>
+
+    <!-- Second Big Image -->
+    <div style="text-align: center;">
+        <img src=https://i.pinimg.com/1200x/73/7d/2b/737d2be558c245cbfab577d91d0b8ae6.jpg alt="Second Hero Image" width="600">
+    </div>
+	<!-- Top Center Marvel Title -->
+<h1 style="text-align: center; font-size: 80px;color: #FF3B3F; margin-top: 50px;">
+    MARVEL
+</h1>
+
+<!-- Marvel Information Paragraph -->
+<p style="text-align: center; max-width: 800px; margin: 20px auto; color: #88FFFF; font-size: 18px; line-height: 1.6;">
+    Marvel is a famous company that makes comic books and movies. It started a long time ago, in 1939. Marvel created many popular superheroes like Iron Man, Captain America, Spider-Man, Thor, and the Hulk. These heroes often work together in teams like the Avengers. What makes Marvel special is that all its stories are connected—characters from one movie or comic often appear in another. People love Marvel because its stories are not just about action; they are also about friendship, bravery, and doing what is right. Today, Marvel is loved by people all over the world.
+</p>
+
+<!-- Popular Marvel Movies List -->
+<div style="text-align: center; color:#FF6B6B; max-width: 600px; margin: 20px auto; font-size: 18px; line-height: 1.6;">
+    <p><strong>Some popular Marvel movies:</strong></p>
+    <ol style="text-align: left; display: inline-block;">
+        <li>Iron Man (2008)</li>
+        <li>The Avengers (2012)</li>
+        <li>Captain America: The Winter Soldier (2014)</li>
+        <li>Guardians of the Galaxy (2014)</li>
+        <li>Black Panther (2018)</li>
+        <li>Avengers: Infinity War (2018)</li>
+        <li>Avengers: Endgame (2019)</li>
+        <li>Spider-Man: No Way Home (2021)</li>
+        <li>Doctor Strange in the Multiverse of Madness (2022)</li>
+        <li>Black Panther: Wakanda Forever (2022)</li>
+    </ol>
+</div>
+
+<!-- Hero Cards Section (Horizontal) -->
+<h2 style="text-align: center; margin-top: 50px;">Featured Heroes</h2>
+<div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; text-align: center; color: white; margin-top: 20px;">
+
+    <!-- Card 1 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src="https://i.pinimg.com/736x/49/de/95/49de957ec36827e62bbcf28f22345c67.jpg" alt="Iron Man" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color: red;">IRONMAN / TONY STARK</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Tony Stark, also known as Iron Man, is a genius inventor, billionaire, and superhero. He is smart, witty, and builds high-tech suits of armor to fight evil. Though he can be arrogant, he has a good heart and learns from his mistakes. He is a founding member of the Avengers and is played by Robert Downey Jr. in the movies.
+        </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src="https://i.pinimg.com/1200x/ee/a4/22/eea42288f6bb8a642d0efcf282d4fd46.jpg" alt="Dr. Stephen Strange" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:#FFFF99;">DR. STEPHEN STRANGE</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Doctor Strange is a superhero who was once a famous doctor. After an accident, he could not use his hands properly. He then learned magic and became a powerful sorcerer. He now protects the world from magical dangers. He can control time and travel between dimensions. Played by Benedict Cumberbatch.
+        </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src="https://i.pinimg.com/736x/cc/bf/d2/ccbfd21289fe7944ed94322d99598be5.jpg" alt="Thor" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:#ADD8E6;">THOR / GOD OF THUNDER</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Thor is a powerful superhero from Marvel. He is the God of Thunder from Asgard. He carries a magical hammer named Mjolnir that only he can lift. Thor is strong, brave, and part of the Avengers team. In movies, he is played by Chris Hemsworth.
+        </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src="https://i.pinimg.com/736x/05/06/62/0506629a11cf2712d2575d46501b4d3c.jpg" alt="Hulk" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:#90EE90;">DR. BRUCE BANNER / HULK</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Hulk is a big, green, and super strong superhero. His real name is Dr. Bruce Banner, a smart scientist. After an accident with gamma radiation, he transforms into Hulk whenever he gets angry. He is a founding member of the Avengers and played by Mark Ruffalo.
+        </p>
+    </div>
+
+</div>
+
+<!-- Additional Hero Cards -->
+<div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; text-align: center; color: white; margin-top: 20px;">
+
+    <!-- Card 5 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src=https://i.pinimg.com/1200x/62/a7/04/62a704ba2b3fbb169ddf5dad6af9bca3.jpg alt="SPIDER MAN / PETER PARKER" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:#FF4500;">SPIDER-MAN / PETER PARKER</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Spider-Man (Tom Holland) is a young and friendly superhero. His real name is Peter Parker. He got his powers after being bitten by a radioactive spider. He can climb walls, shoot webs, and has super strength. He is part of the Avengers and loves helping people.
+
+Tom Holland plays Spider-Man in the Marvel movies. He is funny, brave, and sometimes makes mistakes, but always tries to do what’s right. He looks up to heroes like Iron Man.
+        </p>
+    </div>
+
+    <!-- Card 6 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src=https://i.pinimg.com/736x/83/9b/ac/839bacbc986b318dc99830444648ba64.jpg alt="SPIDER-MAN" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:purple;">BLACK PANTHER</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+		Black Panther is a superhero from Marvel. His real name is T'Challa. He is the king of Wakanda, a hidden and technologically advanced African nation. He gets his powers from a special heart-shaped herb, making him stronger, faster, and more agile. He wears a suit made of vibranium, the strongest metal on Earth.
+
+T'Challa is smart, brave, and protects his people and the world. He is also a member of the Avengers. In the movies, he is played by the late Chadwick Boseman
+                    </p>
+    </div>
+
+    <!-- Card 7 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src=https://i.pinimg.com/736x/84/f0/72/84f072501ff530ae270702fc3b23d543.jpg alt="CAPTAIN AMERICA" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:#1E90FF;">CAPTAIN AMERICA / STEVE ROGERS</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Loki is the God of Mischief and Thor’s adopted brother. He is clever, tricky, and loves playing jokes and creating chaos. 🎭✨ Born a Frost Giant but raised in Asgard, he often switches between being a villain and a hero.
+
+He uses magic, illusions, and his sharp mind to get what he wants. Over time, he becomes more likable and even helps save the universe sometimes.
+
+In the Marvel movies, he is played by Tom Hiddleston, who made the character very famous and loved.
+
+
+        </p>
+    </div>
+
+    <!-- Card 8 -->
+    <div style="width: 220px; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px;">
+        <img src=https://i.pinimg.com/736x/e4/f2/a0/e4f2a042f6a57ac856eaa985312165c8.jpg alt="WONDER HERO" width="220" style="display:block; margin: 0 auto;">
+        <h3 style="margin: 10px 0 5px 0; font-size: 18px; color:#32CD32;">WANDA / SCARLET WITCH</h3>
+        <p style="font-size: 16px; line-height: 1.6; color:#88FFFF;">
+            Wanda Maximoff, also known as the Scarlet Witch, is a powerful superhero with magic and reality-changing powers. She can move objects with her mind, create energy blasts, and even alter reality itself. She started as a villain but later became a key member of the Avengers.
+
+Wanda is strong, emotional, and often struggles with loss and love. Her story is both powerful and tragic. In the movies, she is played by Elizabeth Olsen
+        </p>
+    </div>
+<!-- Last Image Section -->
+<div style="text-align: center; margin: 40px 0;">
+    <img src=https://i.pinimg.com/736x/61/17/1a/61171a62f32f1fac78fc75f43da48302.jpg
+         alt="End Image" 
+         style="max-width: 40%; height: auto; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+
+	<p style="color:#88FFFF; font-size: 15px; font-weight: bold;">
+       𝒟𝐸𝐹𝐼𝒩𝐼𝒯𝐸𝐿𝒴 𝑀𝒴 𝐹𝒜𝒱𝒪𝒰𝑅𝐼𝒯𝐸! 𝐼𝑅𝒪𝒩 𝑀𝒜𝒩 — 𝒯𝐻𝐸 𝒢𝐸𝒩𝐼𝒰𝒮, 𝐵𝐼𝐿𝐿𝐼𝒪𝒩𝒜𝐼𝑅𝐸, 𝒫𝐿𝒜𝒴𝐵𝒪𝒴, 𝒫𝐻𝐼𝐿𝒜𝒩𝒯𝐻𝑅𝒪𝒫𝐼𝒮𝒯."
+    </p>
+
+</div>
+
+
+<footer style="
+    position: fixed;   /* Footer ko screen ke fixed position pe laata hai */
+    right: 10px;       /* Right se gap */
+    bottom: 10px;      /* Bottom se gap */
+    
+    color: red;
+
+    border-radius: 3px;
+">
+    © 2025 — Made by ★彡[ᴍʀ.ᴛᴀʏʏᴀʙ]彡★
+			9G
+
+</footer>
